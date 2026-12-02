@@ -1,1 +1,354 @@
-FULL_CONTENT_PLACEHOLDER_WILL_BE_REPLACED_BY_SYSTEM_WITH_LOCAL_FILE_CONTENT_OF_20605_CHARS
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>2027 오구회 마라톤 일정</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/moonspam/NanumSquareNeo@1.0/nanumsquareneo.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
+<style>
+  :root {
+    --bg: #0a0a0a;
+    --text: #f5f5f5;
+    --text-secondary: #888888;
+    --border: #222222;
+    --accent: #ffd600;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: "Inter", "NanumSquare Neo", sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.5;
+    font-size: 15px;
+  }
+  .container {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 80px 32px 120px;
+  }
+  header {
+    margin-bottom: 64px;
+  }
+  header h1 {
+    font-size: 48px;
+    font-weight: 700;
+    letter-spacing: -0.04em;
+    line-height: 1.1;
+    margin-bottom: 12px;
+  }
+  header p {
+    color: var(--text-secondary);
+    font-size: 16px;
+  }
+  .notice {
+    color: var(--text-secondary);
+    font-size: 14px;
+    margin-bottom: 32px;
+    max-width: 480px;
+  }
+  .filters {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    margin-bottom: 56px;
+  }
+  .filter-group {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    align-items: center;
+  }
+  .filter-label {
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--text-secondary);
+    margin-right: 8px;
+    min-width: 36px;
+  }
+  .filter-btn {
+    background: transparent;
+    border: 1px solid var(--border);
+    color: var(--text-secondary);
+    padding: 6px 14px;
+    border-radius: 999px;
+    font-size: 13px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.15s ease;
+  }
+  .filter-btn:hover {
+    border-color: #444;
+    color: var(--text);
+  }
+  .filter-btn.active {
+    background: var(--accent);
+    color: #000;
+    border-color: var(--accent);
+  }
+  .month {
+    margin-bottom: 72px;
+  }
+  .month-title {
+    font-size: 14px;
+    font-weight: 600;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--accent);
+    margin-bottom: 24px;
+  }
+  .race-list {
+    display: flex;
+    flex-direction: column;
+  }
+  .race-card {
+    display: grid;
+    grid-template-columns: 100px 110px 1fr 90px 90px;
+    gap: 16px;
+    align-items: baseline;
+    padding: 20px 0;
+    border-bottom: 1px solid var(--border);
+  }
+  .race-card:last-child {
+    border-bottom: none;
+  }
+  .date {
+    font-size: 15px;
+    font-weight: 700;
+  }
+  .region {
+    font-size: 14px;
+    color: var(--text-secondary);
+  }
+  .info h3 {
+    font-size: 18px;
+    font-weight: 600;
+    margin-bottom: 4px;
+    letter-spacing: -0.02em;
+  }
+  .info h3 a {
+    color: inherit;
+    text-decoration: none;
+  }
+  .info h3 a:hover {
+    color: var(--accent);
+  }
+  .meta {
+    font-size: 14px;
+    color: var(--text-secondary);
+  }
+  .reg-info {
+    font-size: 12px;
+    color: #666;
+    margin-top: 4px;
+  }
+  .dday {
+    font-size: 12px;
+    font-weight: 500;
+    color: var(--accent);
+  }
+  .pref {
+    font-size: 13px;
+    font-weight: 500;
+    text-align: right;
+    color: var(--text-secondary);
+  }
+  .pref.high {
+    color: var(--accent);
+  }
+  .status {
+    font-size: 13px;
+    font-weight: 500;
+    text-align: right;
+  }
+  .status.open {
+    color: var(--accent);
+  }
+  .status.soon {
+    color: #aaa;
+  }
+  .status.closed {
+    color: #555;
+    text-decoration: line-through;
+  }
+  footer {
+    margin-top: 80px;
+    padding-top: 24px;
+    border-top: 1px solid var(--border);
+    font-size: 13px;
+    color: var(--text-secondary);
+  }
+  @media (max-width: 720px) {
+    header h1 { font-size: 36px; }
+    .race-card {
+      grid-template-columns: 1fr 1fr;
+      gap: 8px 16px;
+      padding: 24px 0;
+    }
+    .date { grid-column: 1; }
+    .region { grid-column: 2; text-align: right; }
+    .info { grid-column: 1 / -1; }
+    .pref { grid-column: 1; text-align: left; }
+    .status { grid-column: 2; text-align: right; }
+  }
+</style>
+</head>
+<body>
+<div class="container">
+  <header>
+    <h1>2027<br>오구회<br>마라톤 일정</h1>
+    <p>업데이트 2026.12.02 · 개별 접수 링크는 공개된 것만 반영 · 마감일은 공식 사이트에서 확인 필요</p>
+  </header>
+
+  <div class="notice">
+    접수 상태는 수시로 변경됩니다. 신청 전 공식 홈페이지에서 확인하세요.<br>
+    링크는 가능한 한 실제 접수 페이지로 연결했습니다. 소규모 대회는 주최 측 공지를 확인하세요.
+  </div>
+
+  <div class="filters">
+    <div class="filter-group">
+      <span class="filter-label">지역</span>
+      <button class="filter-btn active" data-filter="region" data-value="all">전체</button>
+      <button class="filter-btn" data-filter="region" data-value="서울">서울</button>
+      <button class="filter-btn" data-filter="region" data-value="경기">경기</button>
+      <button class="filter-btn" data-filter="region" data-value="충남">충남</button>
+      <button class="filter-btn" data-filter="region" data-value="충북">충북</button>
+      <button class="filter-btn" data-filter="region" data-value="전남">전남</button>
+      <button class="filter-btn" data-filter="region" data-value="전북">전북</button>
+      <button class="filter-btn" data-filter="region" data-value="경남">경남</button>
+      <button class="filter-btn" data-filter="region" data-value="경북">경북</button>
+      <button class="filter-btn" data-filter="region" data-value="강원">강원</button>
+      <button class="filter-btn" data-filter="region" data-value="부산">부산</button>
+      <button class="filter-btn" data-filter="region" data-value="대구">대구</button>
+      <button class="filter-btn" data-filter="region" data-value="인천">인천</button>
+      <button class="filter-btn" data-filter="region" data-value="세종">세종</button>
+    </div>
+    <div class="filter-group">
+      <span class="filter-label">접수</span>
+      <button class="filter-btn active" data-filter="status" data-value="all">전체</button>
+      <button class="filter-btn" data-filter="status" data-value="open">접수중</button>
+      <button class="filter-btn" data-filter="status" data-value="soon">오픈 예정</button>
+      <button class="filter-btn" data-filter="status" data-value="closed">마감</button>
+    </div>
+  </div>
+
+  <!-- 1월 -->
+  <section class="month">
+    <div class="month-title">1월</div>
+    <div class="race-list">
+      <div class="race-card"><div class="date">1/1 금</div><div class="region">서울</div><div class="info"><h3><a href="http://xn--zl2bt5ndwfh3g20k.kr/" target="_blank">제11회 새해일출런</a></h3><div class="meta">하프 · 10K · 5K</div></div><div class="pref">인기도: 보통</div><div class="status open">접수중</div></div>
+      <div class="race-card"><div class="date">1/3 일</div><div class="region">대구</div><div class="info"><h3><span>제19회 전국새해알몸마라톤</a></h3><div class="meta">10K · 5K</div></div><div class="pref">인기도: 낮음</div><div class="status open">접수중</div></div>
+      <div class="race-card"><div class="date">1/10 일</div><div class="region">충남 금산</div><div class="info"><h3><a href="https://mara1080.com/event/2c881231-b5dd-4ae8-a587-c02d539566af" target="_blank">전마협 새해 동계 마라톤</a></h3><div class="meta">하프 · 10K · 5K</div><div class="reg-info">등록: 2026.10.12 ~ 2026.12.30</div></div><div class="pref">인기도: 보통</div><div class="status open">접수중 <span class="dday">D-28</span></div></div>
+      <div class="race-card"><div class="date">1/10 일</div><div class="region">충북 제천</div><div class="info"><h3><span>제천 의림지 알몸마라톤</a></h3><div class="meta">7K</div></div><div class="pref">인기도: 낮음</div><div class="status open">접수중</div></div>
+      <div class="race-card"><div class="date">1/10 일</div><div class="region">전남 여수</div><div class="info"><h3><a href="http://ysmarathon.co.kr/" target="_blank">제21회 여수 해양마라톤</a></h3><div class="meta">풀 · 하프 · 10K · 5K</div></div><div class="pref high">인기도: 높음</div><div class="status open">접수중</div></div>
+      <div class="race-card"><div class="date">1/23 토</div><div class="region">서울</div><div class="info"><h3><span>폴라베어 마라톤</a></h3><div class="meta">하프 · 10K · 5K</div></div><div class="pref">인기도: 보통</div><div class="status open">접수중</div></div>
+      <div class="race-card"><div class="date">1/24 일</div><div class="region">강원 태백</div><div class="info"><h3><a href="https://www.instagram.com/snowtrailrun.taebaek/" target="_blank">스노우 트레일런 태백</a></h3><div class="meta">30K · 17K</div></div><div class="pref">인기도: 낮음</div><div class="status open">접수중</div></div>
+      <div class="race-card"><div class="date">1/30 토</div><div class="region">경기 화성</div><div class="info"><h3><a href="http://kihogprun.co.kr/" target="_blank">화성 궁평항 동계훈련 마라톤</a></h3><div class="meta">32K · 하프 · 10K</div></div><div class="pref">인기도: 보통</div><div class="status open">접수중</div></div>
+      <div class="race-card"><div class="date">1/31 일</div><div class="region">강원</div><div class="info"><h3><a href="https://mara1080.com/event/d243ad5f-f193-4e72-9c7e-c46969437cf8" target="_blank">평창 대관령 알몸마라톤</a></h3><div class="meta">10K · 5K</div></div><div class="pref">인기도: 낮음</div><div class="status open">접수중</div></div>
+    </div>
+  </section>
+
+  <!-- 2월 -->
+  <section class="month">
+    <div class="month-title">2월</div>
+    <div class="race-list">
+      <div class="race-card"><div class="date">2/13 토</div><div class="region">전남 고흥</div><div class="info"><h3><a href="https://mara1080.com/event/c0c0a4a4-eb54-4f93-a0b8-f21d9b2bd168" target="_blank">전마협 고흥 누리호 마라톤</a></h3><div class="meta">10K · 5K</div></div><div class="pref">인기도: 보통</div><div class="status open">접수중</div></div>
+      <div class="race-card"><div class="date">2/14 일</div><div class="region">서울 여의도</div><div class="info"><h3><a href="https://dkrun.co.kr/" target="_blank">희망드림 제24회 동계마라톤</a></h3><div class="meta">32K · 하프 · 10K · 5K</div><div class="reg-info">등록: 2026.11월 ~ 2027.1월 (확인 필요)</div></div><div class="pref high">인기도: 높음</div><div class="status open">접수중</div></div>
+      <div class="race-card"><div class="date">2/14 일</div><div class="region">서울</div><div class="info"><h3><a href="http://www.chocorun.kr/" target="_blank">초코런</a></h3><div class="meta">10K · 5K</div></div><div class="pref">인기도: 낮음</div><div class="status open">접수중</div></div>
+      <div class="race-card"><div class="date">2/20 토</div><div class="region">서울</div><div class="info"><h3><a href="https://youthrun.co.kr/" target="_blank">희망 청춘런</a></h3><div class="meta">하프 · 10K · 5K</div></div><div class="pref">인기도: 보통</div><div class="status open">접수중</div></div>
+      <div class="race-card"><div class="date">2/20 토</div><div class="region">경남 밀양</div><div class="info"><h3><a href="https://www.miryangmarathon.com" target="_blank">제23회 밀양아리랑마라톤</a></h3><div class="meta">하프 · 10K · 5K</div></div><div class="pref high">인기도: 높음</div><div class="status open">접수중</div></div>
+      <div class="race-card"><div class="date">2/21 일</div><div class="region">충북 청주</div><div class="info"><h3><a href="https://mara1080.com/event/b1aef378-cf4a-43b9-b2fd-a2d1ae33bc15" target="_blank">청주 무심천 투데이 마라톤</a></h3><div class="meta">풀 · 하프 · 10K · 5K</div></div><div class="pref">인기도: 보통</div><div class="status open">접수중</div></div>
+      <div class="race-card"><div class="date">2/27 토</div><div class="region">세종</div><div class="info"><h3><a href="https://runten.co.kr/" target="_blank">런텐 세종 전국 10K</a></h3><div class="meta">10K · 5K</div></div><div class="pref">인기도: 보통</div><div class="status open">접수중</div></div>
+      <div class="race-card"><div class="date">2/28 일</div><div class="region">전북 정읍</div><div class="info"><h3><a href="https://www.jdmarathon.com/" target="_blank">정읍 동학마라톤</a></h3><div class="meta">풀 · 30K · 10K · 5K</div></div><div class="pref">인기도: 보통</div><div class="status open">접수중</div></div>
+      <div class="race-card"><div class="date">2/28 일</div><div class="region">경기 수원</div><div class="info"><h3><a href="https://www.ggimarathon.com/ggimarathon/" target="_blank">경기 수원 국제하프마라톤</a></h3><div class="meta">하프 · 10K · 5K</div></div><div class="pref high">인기도: 높음</div><div class="status open">접수중</div></div>
+      <div class="race-card"><div class="date">2/28 일</div><div class="region">서울</div><div class="info"><h3><a href="http://www.koreatrail.net/" target="_blank">산불예방 한국 서울마라톤</a></h3><div class="meta">풀 · 하프 · 10K · 6K</div></div><div class="pref">인기도: 보통</div><div class="status open">접수중</div></div>
+      <div class="race-card"><div class="date">2/28 일</div><div class="region">대구</div><div class="info"><h3><a href="https://daegumarathon.daegu.go.kr/" target="_blank">2027 대구마라톤</a></h3><div class="meta">풀 · 10K · 건강달리기</div><div class="reg-info">1차 종료 / 2차 일부 진행 중</div></div><div class="pref high">인기도: 높음</div><div class="status open">접수중 <span class="dday">확인 필요</span></div></div>
+    </div>
+  </section>
+
+  <!-- 3월 -->
+  <section class="month">
+    <div class="month-title">3월</div>
+    <div class="race-list">
+      <div class="race-card"><div class="date">3/1 월</div><div class="region">서울 뚝섬</div><div class="info"><h3><a href="https://mara1080.com/event/83acaaf1-1e30-411a-ac71-5e909ba1f7d9" target="_blank">머니투데이 삼일절 마라톤</a></h3><div class="meta">풀 · 하프 · 10K · 5K</div></div><div class="pref high">인기도: 높음</div><div class="status open">접수중</div></div>
+      <div class="race-card"><div class="date">3/7 일</div><div class="region">경기 부천</div><div class="info"><h3><a href="https://bskrun.co.kr/" target="_blank">부천 국제 10K 로드레이스</a></h3><div class="meta">10K · 3.5K</div></div><div class="pref">인기도: 보통</div><div class="status open">접수중</div></div>
+      <div class="race-card"><div class="date">3/7 일</div><div class="region">전북 무주</div><div class="info"><h3><a href="https://mara1080.com/event/6b68a627-24cf-4844-ac1d-9358b2a54227" target="_blank">무주 반딧불 하프마라톤</a></h3><div class="meta">하프 · 10K · 5K</div></div><div class="pref">인기도: 보통</div><div class="status open">접수중</div></div>
+      <div class="race-card"><div class="date">3/13 토</div><div class="region">충남 금산</div><div class="info"><h3><a href="https://mara1080.com/event/6397382b-be8d-4aee-b724-68f9fad03f29" target="_blank">금산 인삼 웰빙 마라톤</a></h3><div class="meta">하프 · 10K · 5K</div></div><div class="pref">인기도: 보통</div><div class="status open">접수중</div></div>
+      <div class="race-card"><div class="date">3/13 토</div><div class="region">경남 창녕</div><div class="info"><h3><a href="https://www.cngmarathon.co.kr/" target="_blank">제21회 창녕부곡온천마라톤</a></h3><div class="meta">하프 · 10K · 5K</div></div><div class="pref">인기도: 보통</div><div class="status soon">오픈 예정</div></div>
+      <div class="race-card"><div class="date">3/14 일</div><div class="region">경기 이천</div><div class="info"><h3><a href="https://mara1080.com/event/2b3a03c4-4fc6-4d34-8a33-2449fafcaa23" target="_blank">제28회 이천 도자기 마라톤</a></h3><div class="meta">하프 · 10K</div></div><div class="pref high">인기도: 높음</div><div class="status open">접수중</div></div>
+      <div class="race-card"><div class="date">3/14 일</div><div class="region">부산</div><div class="info"><h3><a href="https://dadaeporun.kr/" target="_blank">부산 다대포 마라톤</a></h3><div class="meta">하프 · 10K · 5K</div></div><div class="pref high">인기도: 높음</div><div class="status open">접수중</div></div>
+      <div class="race-card"><div class="date">3/14 일</div><div class="region">서울</div><div class="info"><h3><a href="http://koreatrail.net/" target="_blank">남산 산불예방 친선마라톤</a></h3><div class="meta">15K · 8K</div></div><div class="pref">인기도: 보통</div><div class="status open">접수중</div></div>
+      <div class="race-card"><div class="date">3/21 일</div><div class="region">서울 광화문</div><div class="info"><h3><a href="https://seoul-marathon.com" target="_blank">2027 서울마라톤</a></h3><div class="meta">풀 · 10K</div><div class="reg-info">본접수 마감됨 (2026.6월)</div></div><div class="pref high">인기도: 높음</div><div class="status closed">마감</div></div>
+      <div class="race-card"><div class="date">3/27 토</div><div class="region">서울</div><div class="info"><h3><a href="http://kdjrun.kr/" target="_blank">김대중 평화마라톤</a></h3><div class="meta">하프 · 10K · 5K</div></div><div class="pref">인기도: 보통</div><div class="status open">접수중</div></div>
+      <div class="race-card"><div class="date">3/28 일</div><div class="region">경남 합천</div><div class="info"><h3><a href="http://hcmrt.or.kr/" target="_blank">제26회 합천 벚꽃마라톤</a></h3><div class="meta">풀 · 하프 · 10K · 5K</div></div><div class="pref high">인기도: 높음</div><div class="status open">접수중</div></div>
+    </div>
+  </section>
+
+  <!-- 4월 -->
+  <section class="month">
+    <div class="month-title">4월</div>
+    <div class="race-list">
+      <div class="race-card"><div class="date">4/3 토</div><div class="region">전북 장수</div><div class="info"><h3><a href="https://rocknrun.kr/" target="_blank">장수 트레일레이스 Spring</a></h3><div class="meta">70K ~ 5K</div></div><div class="pref">인기도: 낮음</div><div class="status open">접수중</div></div>
+      <div class="race-card"><div class="date">4/4 일</div><div class="region">경북 영주</div><div class="info"><h3><a href="http://www.sobaekmarathon.go.kr/" target="_blank">영주 소백산마라톤</a></h3><div class="meta">풀 · 하프 · 10K · 5K</div></div><div class="pref">인기도: 보통</div><div class="status open">접수중</div></div>
+      <div class="race-card"><div class="date">4/11 일</div><div class="region">인천</div><div class="info"><h3><a href="https://k-player.or.kr/" target="_blank">인천 K-마라톤</a></h3><div class="meta">풀 · 10K · 5K</div></div><div class="pref high">인기도: 높음</div><div class="status open">접수중</div></div>
+      <div class="race-card"><div class="date">4/18 일</div><div class="region">부산 기장</div><div class="info"><h3><a href="http://www.badarun.co.kr/" target="_blank">오션뷰 기장바다마라톤</a></h3><div class="meta">하프 · 10K</div></div><div class="pref high">인기도: 높음</div><div class="status open">접수중</div></div>
+    </div>
+  </section>
+
+  <!-- 5월 -->
+  <section class="month">
+    <div class="month-title">5월</div>
+    <div class="race-list">
+      <div class="race-card"><div class="date">5/9 일</div><div class="region">서울 여의도</div><div class="info"><h3><a href="https://soaam.runningdr.co.kr/" target="_blank">소아암환우돕기 서울시민마라톤</a></h3><div class="meta">하프 · 10K · 5K</div></div><div class="pref">인기도: 보통</div><div class="status soon">오픈 예정</div></div>
+      <div class="race-card"><div class="date">5/16 일</div><div class="region">전남</div><div class="info"><h3><a href="http://koreatrail.net/" target="_blank">제39회 지리산 UTMB</a></h3><div class="meta">48K · 40K</div></div><div class="pref">인기도: 낮음</div><div class="status open">접수중</div></div>
+      <div class="race-card"><div class="date">5/22 토</div><div class="region">세종</div><div class="info"><h3><a href="https://dtrail.co.kr/" target="_blank">금강 울트라마라톤</a></h3><div class="meta">100K · 50K</div></div><div class="pref">인기도: 낮음</div><div class="status open">접수중</div></div>
+      <div class="race-card"><div class="date">5/23 일</div><div class="region">서울</div><div class="info"><h3><a href="https://mastershalf.kr/" target="_blank">마스터즈 하프마라톤</a></h3><div class="meta">하프 · 10K · 5K</div></div><div class="pref">인기도: 보통</div><div class="status open">접수중</div></div>
+      <div class="race-card"><div class="date">5/23 일</div><div class="region">서울 여의도</div><div class="info"><h3><a href="https://amarunsb.com/" target="_blank">새벽 강변 국제마라톤</a></h3><div class="meta">하프 · 10K · 5K</div></div><div class="pref">인기도: 보통</div><div class="status soon">오픈 예정</div></div>
+    </div>
+  </section>
+
+  <footer>
+    대회 이름 클릭 시 접수/상세 페이지로 이동합니다.
+  </footer>
+</div>
+
+<script>
+  const filters = { region: 'all', status: 'all' };
+  const buttons = document.querySelectorAll('.filter-btn');
+  const cards = document.querySelectorAll('.race-card');
+  const months = document.querySelectorAll('.month');
+
+  buttons.forEach(btn => {
+    btn.addEventListener('click', () => {
+      const type = btn.dataset.filter;
+      const value = btn.dataset.value;
+      filters[type] = value;
+
+      document.querySelectorAll(`.filter-btn[data-filter="${type}"]`).forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+
+      applyFilters();
+    });
+  });
+
+  function applyFilters() {
+    cards.forEach(card => {
+      const region = card.querySelector('.region').textContent;
+      const statusEl = card.querySelector('.status');
+      const status = statusEl.classList.contains('open') ? 'open' :
+                     statusEl.classList.contains('soon') ? 'soon' : 'closed';
+
+      const regionMatch = filters.region === 'all' || region.includes(filters.region);
+      const statusMatch = filters.status === 'all' || status === filters.status;
+
+      card.style.display = (regionMatch && statusMatch) ? '' : 'none';
+    });
+
+    months.forEach(month => {
+      const visible = month.querySelectorAll('.race-card:not([style*="display: none"])').length;
+      month.style.display = visible > 0 ? '' : 'none';
+    });
+  }
+</script>
+</body>
+</html>
